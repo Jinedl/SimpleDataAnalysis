@@ -1,3 +1,5 @@
+> **Исторический репозиторий / Historical repository.** Проект включён в объединённое портфолио [Data Science & Applied Analytics](https://github.com/Jinedl/DataScience/tree/main/applied/tabular-analysis). Исходная история и материалы сохранены здесь.
+
 # SimpleDataAnalysis
 
 ## EN
